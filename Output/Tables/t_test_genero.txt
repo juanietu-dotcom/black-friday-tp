@@ -1,0 +1,12 @@
+
+	Welch Two Sample t-test
+
+data:  Purchase by Gender
+t = -46.358, df = 245163, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group F and group M is not equal to 0
+95 percent confidence interval:
+ -732.6806 -673.2399
+sample estimates:
+mean in group F mean in group M 
+       8734.566        9437.526 
+
